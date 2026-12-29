@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruby Health — מודבורד השראה</title>
+<meta name="claude:search" content="מודבורד קונספטים לפרויקט Ruby Health, מסודר סביב שלושה כיווני קונספט: רטרו־פיוצ׳ריזם, איור Rubber hose ואיור בהשראת נורמן רוקוול, ולצידם אווירת בית, מתחרים ורפרנסים קודמים. כל רפרנס ממוספר, ואפשר לסמן לב או איקס ולהעתיק את הבחירות.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#141414,#f2f2f2);--mut:light-dark(#5f5f5f,#a0a0a0);--line:light-dark(#e6e6e6,#2a2a2a);--ruby:#c4122f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--ruby);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div{max-width:1240px;margin:auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto}
+nav button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:none;font-size:15px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav small{opacity:.6;margin-inline-start:4px}
+.intro{max-width:1240px;margin:auto;padding:28px 16px 0;font-size:17px;color:var(--mut);max-inline-size:min(1240px,100%)}
+.intro p{margin:0;max-width:68ch}
+</style>
+<nav><div id="f"></div></nav>
+<div class="intro"><p>חמישה כיווני קונספט שיוצאים מאותו רעיון: העתיד כפי שדמיינו אותו פעם. שירות אישי, חם ומכבד, שדואג לבן אדם, במקום עולם מכני וקר.</p></div>
+<style>
+section{max-width:1240px;margin:auto;padding:36px 16px 8px}
+section h2{font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.05;margin:0 0 8px}
+section h2 i{font-style:normal;color:var(--ruby);margin-inline-end:10px}
+section>p{margin:0 0 18px;max-width:68ch;color:var(--mut)}
+.g{columns:4 230px;column-gap:12px}
+.g.w{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:start}.g.w figure{margin:0}.g.w figure .a{top:8px;bottom:auto}
+figure{break-inside:avoid;margin:0 0 12px;position:relative;border-radius:4px;overflow:hidden;background:var(--line)}
+figure img{display:block;width:100%;height:auto}
+figure b{position:absolute;top:8px;inset-inline-start:8px;background:#141414;color:#fff;font-size:13px;font-weight:500;padding:1px 8px;border-radius:12px}
+figure .a{position:absolute;bottom:8px;inset-inline-end:8px;display:flex;gap:6px}
+figure .a button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#141414;font-size:18px;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+figure .a button[aria-pressed=true].y{background:var(--ruby);color:#fff}
+figure .a button[aria-pressed=true].n{background:#141414;color:#fff}
+figure.no img{opacity:.25}
+figure.yes{outline:3px solid var(--ruby);outline-offset:-3px}
+</style>
+<main id="m"></main>
+<style>
+#bar{position:fixed;bottom:0;inset-inline:0;background:var(--ink);color:var(--bg);z-index:6}
+#bar div{max-width:1240px;margin:auto;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#bar span{flex:1;font-size:15px}
+#bar button{min-height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--ruby);color:#fff;font-weight:500}
+#bar a.v{color:inherit;font-size:14px}#bar button.c{background:none;border:1px solid currentColor;color:inherit}
+footer{max-width:1240px;margin:auto;padding:24px 16px 110px;font-size:13px;color:var(--mut)}
+</style>
+<div id="bar"><div><span id="s"></span><button id="snd">שליחת הבחירות</button><button class="c" id="cp">העתקת קישור</button><button class="c" id="cl">ניקוי</button></div></div>
+<footer>הרפרנסים שייכים ליוצריהם ומשמשים להשראה פנימית בלבד.</footer>
+<script>
+{
+const D=[["g000.jpg", "old"], ["g001.jpg", "old"], ["g002.jpg", "old"], ["g003.jpg", "old"], ["g004.jpg", "old"], ["g005.jpg", "old"], ["g006.jpg", "old"], ["g007.jpg", "old"], ["g008.jpg", "old"], ["g009.jpg", "old"], ["g010.jpg", "old"], ["g011.jpg", "old"], ["g012.jpg", "old"], ["g013.jpg", "old"], ["g014.jpg", "old"], ["g015.jpg", "old"], ["g016.jpg", "old"], ["g017.jpg", "old"], ["g018.jpg", "old"], ["g019.jpg", "old"], ["g020.jpg", "old"], ["g021.jpg", "old"], ["g022.jpg", "old"], ["g023.jpg", "old"], ["g024.jpg", "old"], ["g025.jpg", "old"], ["g026.jpg", "old"], ["g027.jpg", "old"], ["g028.jpg", "old"], ["g029.jpg", "old"], ["g030.jpg", "old"], ["g031.jpg", "old"], ["g032.jpg", "old"], ["g033.jpg", "old"], ["g034.jpg", "old"], ["g035.jpg", "old"], ["g036.jpg", "old"], ["g037.jpg", "old"], ["g038.jpg", "old"], ["g039.jpg", "old"], ["g040.jpg", "old"], ["g041.jpg", "old"], ["g042.jpg", "old"], ["g043.jpg", "old"], ["g044.jpg", "old"], ["g045.jpg", "old"], ["g046.jpg", "old"], ["g047.jpg", "old"], ["g048.jpg", "old"], ["g049.jpg", "old"], ["g050.jpg", "old"], ["g051.jpg", "old"], ["g052.jpg", "old"], ["g053.jpg", "old"], ["g054.jpg", "old"], ["g055.jpg", "old"], ["g056.jpg", "old"], ["g057.jpg", "old"], ["g058.jpg", "old"], ["g059.jpg", "old"], ["g060.jpg", "old"], ["g061.jpg", "old"], ["g062.jpg", "old"], ["g063.jpg", "old"], ["g064.jpg", "old"], ["g065.jpg", "old"], ["g066.jpg", "old"], ["g067.jpg", "old"], ["g068.jpg", "old"], ["g069.jpg", "old"], ["g070.jpg", "old"], ["g071.jpg", "old"], ["g072.jpg", "old"], ["g073.jpg", "old"], ["g074.jpg", "old"], ["g075.jpg", "old"], ["g076.jpg", "old"], ["g077.jpg", "old"], ["g078.jpg", "old"], ["g079.jpg", "old"], ["g080.jpg", "old"], ["g081.jpg", "old"], ["g082.jpg", "old"], ["g083.jpg", "old"], ["g084.jpg", "old"], ["g085.jpg", "old"], ["g086.jpg", "old"], ["g087.jpg", "old"], ["g088.jpg", "old"], ["g089.jpg", "old"], ["g090.jpg", "old"], ["g091.jpg", "old"], ["g092.jpg", "old"], ["g093.jpg", "old"], ["g094.jpg", "old"], ["g095.jpg", "old"], ["g096.jpg", "old"], ["g097.jpg", "old"], ["g098.jpg", "old"], ["g099.jpg", "old"], ["g100.jpg", "old"], ["g101.jpg", "old"], ["g102.jpg", "old"], ["g103.jpg", "old"], ["g104.jpg", "old"], ["c13.jpg", "retro"], ["n002.jpg", "retro"], ["n003.jpg", "retro"], ["n004.jpg", "retro"], ["n005.jpg", "retro"], ["n006.jpg", "retro"], ["n007.jpg", "retro"], ["n008.jpg", "retro"], ["n009.jpg", "retro"], ["n010.jpg", "retro"], ["c00.jpg", "call"], ["c01.jpg", "call"], ["c02.jpg", "call"], ["c03.jpg", "call"], ["c04.jpg", "call"], ["c05.jpg", "call"], ["c06.jpg", "call"], ["c07.jpg", "call"], ["c08.jpg", "call"], ["c09.jpg", "call"], ["c10.jpg", "call"], ["c11.jpg", "call"], ["c12.jpg", "call"], ["c14.jpg", "call"], ["c15.jpg", "call"], ["h00.jpg", "mc"], ["h01.jpg", "mc"], ["h02.jpg", "mc"], ["h03.jpg", "mc"], ["h04.jpg", "mc"], ["h05.jpg", "mc"], ["h06.jpg", "mc"], ["h07.jpg", "mc"], ["h08.jpg", "mc"], ["h09.jpg", "mc"], ["h10.jpg", "mc"], ["h11.jpg", "mc"], ["h12.jpg", "mc"], ["h13.jpg", "mc"], ["h14.jpg", "mc"], ["h15.jpg", "mc"], ["h16.jpg", "mc"], ["h17.jpg", "mc"], ["h18.jpg", "mc"], ["n012.jpg", "retro"], ["n013.jpg", "retro"], ["n014.jpg", "retro"], ["n016.jpg", "retro"], ["n017.jpg", "retro"], ["n018.jpg", "retro"], ["n019.jpg", "retro"], ["n020.jpg", "retro"], ["n021.jpg", "retro"], ["n022.jpg", "retro"], ["n023.jpg", "retro"], ["n024.jpg", "retro"], ["n048.jpg", "retro"], ["n049.jpg", "retro"], ["n050.jpg", "retro"], ["n051.jpg", "retro"], ["n045.jpg", "retro"], ["n046.jpg", "retro"], ["n047.jpg", "retro"], ["n011.jpg", "retro"], ["n015.jpg", "retro"], ["n025.jpg", "hose"], ["n026.jpg", "hose"], ["n027.jpg", "hose"], ["n028.jpg", "hose"], ["n029.jpg", "hose"], ["n030.jpg", "hose"], ["n031.jpg", "hose"], ["n032.jpg", "hose"], ["n033.jpg", "hose"], ["n034.jpg", "hose"], ["n035.jpg", "hose"], ["n036.jpg", "hose"], ["n037.jpg", "hose"], ["n038.jpg", "hose"], ["n039.jpg", "hose"], ["n040.jpg", "hose"], ["n041.jpg", "hose"], ["n042.jpg", "hose"], ["n043.jpg", "hose"], ["n044.jpg", "hose"], ["n052.jpg", "rock"], ["n053.jpg", "rock"], ["n054.jpg", "rock"], ["n055.jpg", "rock"], ["n056.jpg", "rock"], ["n057.jpg", "rock"], ["n058.jpg", "rock"], ["n059.jpg", "rock"], ["n060.jpg", "rock"], ["n061.jpg", "rock"], ["n062.jpg", "rock"], ["n063.jpg", "rock"], ["n064.jpg", "rock"], ["n065.jpg", "rock"], ["n000.jpg", "home"], ["n001.jpg", "home"], ["n066.jpg", "home"], ["n067.jpg", "home"], ["n068.jpg", "home"], ["n069.jpg", "home"], ["n070.jpg", "home"], ["n071.jpg", "home"], ["n072.jpg", "home"], ["n073.jpg", "home"], ["n074.jpg", "home"], ["n075.jpg", "home"], ["n076.jpg", "home"], ["n077.jpg", "home"], ["n078.jpg", "comp"], ["n079.jpg", "comp"], ["n080.jpg", "comp"], ["n081.jpg", "comp"], ["n082.jpg", "comp"], ["084.jpg", "old"], ["085.jpg", "old"], ["086.jpg", "old"], ["087.jpg", "old"], ["088.jpg", "old"], ["089.jpg", "old"], ["090.jpg", "old"], ["091.jpg", "old"], ["092.jpg", "old"], ["093.jpg", "old"], ["094.jpg", "old"], ["095.jpg", "old"], ["097.jpg", "old"], ["098.jpg", "old"], ["103.jpg", "old"], ["104.jpg", "old"], ["105.jpg", "old"], ["106.jpg", "old"], ["110.jpg", "old"], ["083.jpg", "old"], ["096.jpg", "old"], ["100.jpg", "old"], ["101.jpg", "old"], ["109.jpg", "old"], ["114.jpg", "old"], ["116.jpg", "old"], ["117.jpg", "old"], ["118.jpg", "old"], ["119.jpg", "old"], ["120.jpg", "old"], ["121.jpg", "old"], ["000.jpg", "old"], ["001.jpg", "old"], ["002.jpg", "old"], ["003.jpg", "old"], ["004.jpg", "old"], ["005.jpg", "old"], ["006.jpg", "old"], ["007.jpg", "old"], ["008.jpg", "old"], ["009.jpg", "old"], ["010.jpg", "old"], ["011.jpg", "old"], ["012.jpg", "old"], ["013.jpg", "old"], ["014.jpg", "old"], ["015.jpg", "old"], ["016.jpg", "old"], ["017.jpg", "old"], ["018.jpg", "old"], ["019.jpg", "old"], ["030.jpg", "old"], ["040.jpg", "old"], ["041.jpg", "old"], ["042.jpg", "old"], ["043.jpg", "old"], ["044.jpg", "old"], ["045.jpg", "old"], ["046.jpg", "old"], ["047.jpg", "old"], ["048.jpg", "old"], ["049.jpg", "old"], ["050.jpg", "old"], ["051.jpg", "old"], ["102.jpg", "old"], ["020.jpg", "old"], ["021.jpg", "old"], ["022.jpg", "old"], ["023.jpg", "old"], ["024.jpg", "old"], ["025.jpg", "old"], ["026.jpg", "old"], ["027.jpg", "old"], ["028.jpg", "old"], ["059.jpg", "old"], ["065.jpg", "old"], ["066.jpg", "old"], ["067.jpg", "old"], ["068.jpg", "old"], ["069.jpg", "old"], ["070.jpg", "old"], ["071.jpg", "old"], ["072.jpg", "old"], ["073.jpg", "old"], ["074.jpg", "old"], ["075.jpg", "old"], ["076.jpg", "old"], ["077.jpg", "old"], ["078.jpg", "old"], ["079.jpg", "old"], ["080.jpg", "old"], ["081.jpg", "old"], ["082.jpg", "old"], ["099.jpg", "old"], ["107.jpg", "old"], ["108.jpg", "old"], ["111.jpg", "old"], ["112.jpg", "old"], ["113.jpg", "old"], ["029.jpg", "old"], ["031.jpg", "old"], ["032.jpg", "old"], ["033.jpg", "old"], ["034.jpg", "old"], ["035.jpg", "old"], ["036.jpg", "old"], ["037.jpg", "old"], ["038.jpg", "old"], ["039.jpg", "old"], ["052.jpg", "old"], ["053.jpg", "old"], ["054.jpg", "old"], ["055.jpg", "old"], ["056.jpg", "old"], ["057.jpg", "old"], ["058.jpg", "old"], ["060.jpg", "old"], ["061.jpg", "old"], ["062.jpg", "old"], ["063.jpg", "old"], ["064.jpg", "old"]],S=[["old", "רפרנסים כלליים", "אוסף פתוח של רפרנסים: אתרים, איור, טיפוגרפיה, זהויות ואווירה."], ["comp", "מתחרים", "אתרי Home Health ו־remote care קיימים, כנקודת השוואה."], ["retro", "רטרו־פיוצ׳ריזם", "העתיד כפי שדמיינו אותו בשנות ה־50 וה־60: אופטימי, אישי ונעים. מחזיר אותנו לשירות שבו מישהו באמת דואג לך, ומתחבר לגיל של המטופלים."], ["mc", "יוסטון: חדר הבקרה", "כל מטופל מקבל יחס של חללית: צוות של רופאים ואחיות שמתמקד בכל פרט קטן ובודק שהכל עובד. אופטימיזציה בלי סוף, שהולכת מעבר למה שצריך ושומרת על הפרטים."], ["hose", "Rubber hose", "סגנון האנימציה של שנות ה־30. חם, אישי ומאוד לא מרגיש AI. מצד אחד מיושן, אבל עם האנימציות הנכונות הוא הופך לשפה גרפית יוצאת דופן, רחוקה מעולם קר ומנוכר."], ["rock", "בהשראת נורמן רוקוול", "איור אמריקאי קלאסי של רופאים, אחיות ומטופלים. נותן כבוד לגישה של פעם: אולד־סקול, נעים, ושם את הבן אדם במרכז ולא את המכונה."], ["call", "הקשר", "החיבור שנוצר סביב האחות: היא מחברת בין הרופא, המטופל וה־AI, ומהקשר הזה נולד טיפול שעובד. כל צד מדבר בקול שלו, וכולם נפגשים באותה שיחה."], ["home", "אווירה: הבית", "אור חם, טפטים ופינות מוכרות. הבית שבו המטופלים נמצאים בין הביקורים, כבסיס לצילום ולטקסטורות."]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+let st={};try{st=JSON.parse(localStorage.getItem('ruby-mb4')||'{}')}catch(e){}
+const Q=new URLSearchParams(location.search),fromLink=Q.has('y')||Q.has('n');
+if(fromLink){st={};for(const k of (Q.get('y')||'').split(',').filter(Boolean))st[k]='yes';for(const k of (Q.get('n')||'').split(',').filter(Boolean))st[k]='no'}
+const save=()=>{if(fromLink)return;try{localStorage.setItem('ruby-mb4',JSON.stringify(st))}catch(e){}};
+let cur='all',n=0;const CN={retro:1,mc:2,hose:3,rock:4,call:5};
+const m=document.getElementById('m'),f=document.getElementById('f'),s=document.getElementById('s');
+m.innerHTML=S.map(([k,t,p],si)=>`<section data-k="${k}"><h2>${CN[k]?`<i>${CN[k]}</i>`:''}${esc(t)}</h2><p>${esc(p)}</p><div class="g${k==='comp'?' w':''}">${D.filter(d=>d[1]===k).map(d=>{n++;return `<figure data-n="${n}"><img src="img/${d[0]}" alt="רפרנס ${n}" loading="lazy"><b>${n}</b><div class="a"><button class="y" aria-label="אהבתי ${n}" aria-pressed="false">♥</button><button class="n" aria-label="לא מתאים ${n}" aria-pressed="false">✕</button></div></figure>`}).join('')}</div></section>`).join('');
+f.innerHTML=`<button data-k="all" aria-pressed="true">הכול</button>`+S.map(([k,t])=>`<button data-k="${k}" aria-pressed="false">${esc(t)}<small>${D.filter(d=>d[1]===k).length}</small></button>`).join('');
+const paint=()=>{for(const sec of m.children)sec.hidden=cur!=='all'&&sec.dataset.k!==cur;
+for(const el of m.querySelectorAll('figure')){const v=st[el.dataset.n];el.className=v||'';el.querySelector('.y').setAttribute('aria-pressed',v==='yes');el.querySelector('.n').setAttribute('aria-pressed',v==='no')}
+const y=Object.values(st).filter(v=>v==='yes').length,no=Object.values(st).filter(v=>v==='no').length;s.textContent=(fromLink?'בחירות מהקישור: ':'סימנתם ')+`${y} ♥ · ${no} ✕`};
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;for(const x of f.children)x.setAttribute('aria-pressed',x===b);paint();scrollTo({top:0})});
+m.addEventListener('click',e=>{const b=e.target.closest('figure button');if(!b)return;const k=b.closest('figure').dataset.n,v=b.classList.contains('y')?'yes':'no';if(st[k]===v)delete st[k];else st[k]=v;save();paint()});
+const list=v=>Object.keys(st).filter(k=>st[k]===v).map(Number).sort((a,b)=>a-b);
+const link=()=>{const y=list('yes').join(','),no=list('no').join(',');return location.origin+location.pathname+'?y='+y+'&n='+no};
+const MAIL='matan@studiostreetlight.com';
+document.getElementById('snd').addEventListener('click',()=>{const body=`אהבתי: ${list('yes').join(', ')||'—'}\nלא מתאים: ${list('no').join(', ')||'—'}\n\nקישור לבחירות:\n${link()}`;location.href=`mailto:${MAIL}?subject=${encodeURIComponent('Ruby Health – בחירות מהמודבורד')}&body=${encodeURIComponent(body)}`});
+document.getElementById('cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(link());e.target.textContent='הועתק ✓'}catch(_){prompt('העתיקו את הקישור:',link())}setTimeout(()=>e.target.textContent='העתקת קישור',1800)});
+document.getElementById('cl').addEventListener('click',()=>{st={};save();paint()});
+paint();
+}
+</script>
+</body></html>
